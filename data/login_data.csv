@@ -1,0 +1,4 @@
+username,password,esperado
+standard_user,secret_sauce,ok
+locked_out_user,secret_sauce,error
+usuario_falso,clave_mala,error
