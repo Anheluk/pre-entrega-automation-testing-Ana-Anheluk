@@ -1,0 +1,28 @@
+INFO     pages.login_page:login_page.py:17 Abriendo https://www.saucedemo.com
+INFO     pages.login_page:login_page.py:21 Login con usuario: standard_user
+INFO     pages.inventory_page:inventory_page.py:22 Agregando al carrito: Sauce Labs Backpack
+INFO     pages.inventory_page:inventory_page.py:30 Yendo al carrito
+INFO     pages.login_page:login_page.py:17 Abriendo https://www.saucedemo.com
+INFO     pages.login_page:login_page.py:21 Login con usuario: standard_user
+INFO     pages.inventory_page:inventory_page.py:22 Agregando al carrito: Sauce Labs Backpack
+INFO     pages.inventory_page:inventory_page.py:30 Yendo al carrito
+INFO     pages.cart_page:cart_page.py:23 Yendo al checkout
+INFO     pages.checkout_page:checkout_page.py:19 Completando datos del comprador: Anita Test
+INFO     pages.checkout_page:checkout_page.py:25 Continuando con el checkout
+INFO     pages.checkout_page:checkout_page.py:29 Finalizando la compra
+INFO     pages.login_page:login_page.py:17 Abriendo https://www.saucedemo.com
+INFO     pages.login_page:login_page.py:21 Login con usuario: standard_user
+INFO     pages.inventory_page:inventory_page.py:22 Agregando al carrito: Sauce Labs Backpack
+INFO     pages.inventory_page:inventory_page.py:30 Yendo al carrito
+INFO     pages.cart_page:cart_page.py:23 Yendo al checkout
+INFO     pages.checkout_page:checkout_page.py:19 Completando datos del comprador: Ana Gomez
+INFO     pages.checkout_page:checkout_page.py:25 Continuando con el checkout
+INFO     pages.checkout_page:checkout_page.py:29 Finalizando la compra
+INFO     pages.login_page:login_page.py:17 Abriendo https://www.saucedemo.com
+INFO     pages.login_page:login_page.py:21 Login con usuario: standard_user
+INFO     pages.login_page:login_page.py:17 Abriendo https://www.saucedemo.com
+INFO     pages.login_page:login_page.py:21 Login con usuario: standard_user
+INFO     pages.login_page:login_page.py:17 Abriendo https://www.saucedemo.com
+INFO     pages.login_page:login_page.py:21 Login con usuario: locked_out_user
+INFO     pages.login_page:login_page.py:17 Abriendo https://www.saucedemo.com
+INFO     pages.login_page:login_page.py:21 Login con usuario: usuario_falso
