@@ -1,33 +1,33 @@
-2026-12-02 21:12:10 | INFO | test_api | GET /posts/1
-2026-12-02 21:12:11 | INFO | test_api | GET /posts/99999 (escenario de error)
-2026-12-02 21:12:12 | INFO | test_api | POST /posts
-2026-12-02 21:12:13 | INFO | test_api | DELETE /posts/1
-2026-12-02 21:12:14 | INFO | test_api | GET /users/1 y luego POST con su id
-2026-12-02 21:12:17 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
-2026-12-02 21:12:18 | INFO | pages.login_page | Login con usuario: standard_user
-2026-12-02 21:12:18 | INFO | pages.inventory_page | Agregando al carrito: Sauce Labs Backpack
-2026-12-02 21:12:19 | INFO | pages.inventory_page | Yendo al carrito
-2026-12-02 21:12:23 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
-2026-12-02 21:12:23 | INFO | pages.login_page | Login con usuario: standard_user
-2026-12-02 21:12:24 | INFO | pages.inventory_page | Agregando al carrito: Sauce Labs Backpack
-2026-12-02 21:12:24 | INFO | pages.inventory_page | Yendo al carrito
-2026-12-02 21:12:24 | INFO | pages.cart_page | Yendo al checkout
-2026-12-02 21:12:24 | INFO | pages.checkout_page | Completando datos del comprador: Anita Test
-2026-12-02 21:12:24 | INFO | pages.checkout_page | Continuando con el checkout
-2026-12-02 21:12:24 | INFO | pages.checkout_page | Finalizando la compra
-2026-12-02 21:12:28 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
-2026-12-02 21:12:28 | INFO | pages.login_page | Login con usuario: standard_user
-2026-12-02 21:12:29 | INFO | pages.inventory_page | Agregando al carrito: Sauce Labs Backpack
-2026-12-02 21:12:29 | INFO | pages.inventory_page | Yendo al carrito
-2026-12-02 21:12:29 | INFO | pages.cart_page | Yendo al checkout
-2026-12-02 21:12:29 | INFO | pages.checkout_page | Completando datos del comprador: Ana Gomez
-2026-12-02 21:12:29 | INFO | pages.checkout_page | Continuando con el checkout
-2026-12-02 21:12:30 | INFO | pages.checkout_page | Finalizando la compra
-2026-12-02 21:12:33 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
-2026-12-02 21:12:34 | INFO | pages.login_page | Login con usuario: standard_user
-2026-12-02 21:12:38 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
-2026-12-02 21:12:38 | INFO | pages.login_page | Login con usuario: standard_user
-2026-12-02 21:12:42 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
-2026-12-02 21:12:43 | INFO | pages.login_page | Login con usuario: locked_out_user
-2026-12-02 21:12:47 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
-2026-12-02 21:12:47 | INFO | pages.login_page | Login con usuario: usuario_falso
+2026-12-02 21:28:30 | INFO | test_api | GET /posts/1
+2026-12-02 21:28:31 | INFO | test_api | GET /posts/99999 (escenario de error)
+2026-12-02 21:28:34 | INFO | test_api | POST /posts
+2026-12-02 21:28:35 | INFO | test_api | DELETE /posts/1
+2026-12-02 21:28:39 | INFO | test_api | GET /users/1 y luego POST con su id
+2026-12-02 21:28:44 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
+2026-12-02 21:28:45 | INFO | pages.login_page | Login con usuario: standard_user
+2026-12-02 21:28:46 | INFO | pages.inventory_page | Agregando al carrito: Sauce Labs Backpack
+2026-12-02 21:28:46 | INFO | pages.inventory_page | Yendo al carrito
+2026-12-02 21:28:52 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
+2026-12-02 21:28:52 | INFO | pages.login_page | Login con usuario: standard_user
+2026-12-02 21:28:53 | INFO | pages.inventory_page | Agregando al carrito: Sauce Labs Backpack
+2026-12-02 21:28:53 | INFO | pages.inventory_page | Yendo al carrito
+2026-12-02 21:28:53 | INFO | pages.cart_page | Yendo al checkout
+2026-12-02 21:28:53 | INFO | pages.checkout_page | Completando datos del comprador: Anita Test
+2026-12-02 21:28:54 | INFO | pages.checkout_page | Continuando con el checkout
+2026-12-02 21:28:54 | INFO | pages.checkout_page | Finalizando la compra
+2026-12-02 21:28:59 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
+2026-12-02 21:29:00 | INFO | pages.login_page | Login con usuario: standard_user
+2026-12-02 21:29:00 | INFO | pages.inventory_page | Agregando al carrito: Sauce Labs Backpack
+2026-12-02 21:29:00 | INFO | pages.inventory_page | Yendo al carrito
+2026-12-02 21:29:00 | INFO | pages.cart_page | Yendo al checkout
+2026-12-02 21:29:00 | INFO | pages.checkout_page | Completando datos del comprador: Ana Gomez
+2026-12-02 21:29:01 | INFO | pages.checkout_page | Continuando con el checkout
+2026-12-02 21:29:01 | INFO | pages.checkout_page | Finalizando la compra
+2026-12-02 21:29:07 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
+2026-12-02 21:29:10 | INFO | pages.login_page | Login con usuario: standard_user
+2026-12-02 21:29:15 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
+2026-12-02 21:29:17 | INFO | pages.login_page | Login con usuario: standard_user
+2026-12-02 21:29:22 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
+2026-12-02 21:29:23 | INFO | pages.login_page | Login con usuario: locked_out_user
+2026-12-02 21:29:29 | INFO | pages.login_page | Abriendo https://www.saucedemo.com
+2026-12-02 21:29:30 | INFO | pages.login_page | Login con usuario: usuario_falso
