@@ -2,6 +2,7 @@ import os
 from datetime import datetime
 
 import pytest
+import tempfile
 from pytest_html import extras
 from selenium import webdriver
 
@@ -9,6 +10,19 @@ from selenium import webdriver
 @pytest.fixture
 def driver(request):
     options = webdriver.ChromeOptions()
+    options.add_argument("--incognito")
+    options.add_argument(f"--user-data-dir={tempfile.mkdtemp()}")
+    options.add_argument("--no-first-run")
+    options.add_argument("--no-default-browser-check")
+    options.add_argument("--password-store=basic")
+    options.add_argument("--disable-features=PasswordLeakDetection,SafeBrowsingEnhancedProtection")
+    options.add_experimental_option("prefs", {
+        "credentials_enable_service": False,
+        "profile.password_manager_enabled": False,
+        "profile.password_manager_leak_detection": False,
+        "safebrowsing.enabled": False,
+    })
+    options.add_experimental_option("excludeSwitches", ["enable-automation"])
     if os.getenv("HEADLESS") == "true":
         options.add_argument("--headless=new")
         options.add_argument("--no-sandbox")
